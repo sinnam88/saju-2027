@@ -1490,33 +1490,7 @@ select.input option{background:#0B1529; color:#DCE8F5}
           </button>
         </nav>
 
-        <!-- 공유하기 (결과 상단) -->
-        <section class="share-card glass" id="shareTop" aria-label="친구와 단톡방에 공유하기">
-          <div class="share-head">
-            <h2 class="share-title">친구, 단톡방에 공유하기</h2>
-            <p class="share-sub">내 사주 한 줄 요약이나 페이지 링크를 복사해 카톡, 쓰레드, 블로그에 바로 붙여 넣어 보세요. 생년월일과 출생 시간은 공유 문구에 들어가지 않습니다.</p>
-          </div>
-          <p class="share-preview js-share-preview" aria-live="polite"></p>
-          <div class="share-actions">
-            <button class="btn btn-gold js-share-summary" type="button">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2"/></svg>
-              <span class="sbtn-txt">내 사주 한 줄 요약 복사<small>카톡, 쓰레드, 단톡방에 붙여 넣기</small></span>
-            </button>
-            <button class="btn btn-jade js-share-link" type="button">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></svg>
-              <span class="sbtn-txt">페이지 링크 복사<small>sinnam88.github.io/saju-2027</small></span>
-            </button>
-            <button class="btn btn-ghost js-share-native" type="button">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
-              <span class="sbtn-txt">기기 공유하기<small>공유 시트 열기, 미지원 시 자동 복사</small></span>
-            </button>
-            <button class="btn btn-gold share-card-hl js-share-card" type="button">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M9 8h6M9 12h4"/><path d="M12 15v4M10 17l2 2 2-2"/></svg>
-              <span class="sbtn-txt">9:16 운세 카드 이미지 저장<small>인스타 스토리, 카톡 공유용 PNG</small></span>
-            </button>
-          </div>
-          <p class="share-foot">한 줄 요약에는 일간 캐릭터와 올해 핵심 키워드만 담깁니다. 이름, 생년월일, 출생 시간은 절대 들어가지 않아요.</p>
-        </section>
+        
 
         <!-- 탭 1: 사주 명식 -->
         <section class="tab-panel" id="panel-ming" role="tabpanel" aria-labelledby="tab-ming">
@@ -1546,6 +1520,15 @@ select.input option{background:#0B1529; color:#DCE8F5}
             </div>
             <p class="elem-comment" id="elemComment"></p>
           </article>
+        
+          <!-- 타고난 성향과 기질 (사주 명식 탭) -->
+          <article class="glass block tendency-block" id="tendencyCard" aria-labelledby="tendencyTitle">
+            <header class="block-head">
+              <h2 class="block-title" id="tendencyTitle">타고난 성향과 기질</h2>
+              <p class="block-sub">2027 운세를 읽기 전에 내가 타고난 그릇부터 살펴볼게요. 일간, 오행 분포, 일지, 십신을 조합해 성격과 강점, 조심할 버릇, 잘 맞는 일과 관계 스타일을 자세히 풀었습니다.</p>
+            </header>
+            <div id="tendencyBody"></div>
+          </article>
         </section>
 
         <!-- 탭 2: 2027 운세 -->
@@ -1555,14 +1538,7 @@ select.input option{background:#0B1529; color:#DCE8F5}
             <p>타고난 성향과 기질로 시작해 올해 총운, 상반기와 하반기 흐름, 4대 영역 별점, 정미년 십신 심화, 좋은 점과 주의할 점, 충, 합, 형, 해, 파 정밀 분석과 뜻 풀이, 1월부터 12월 월별 기운까지 차례로 담았습니다.</p>
           </div>
 
-          <!-- 타고난 성향과 기질 (2027 운세 맨 앞) -->
-          <article class="glass block tendency-block" id="tendencyCard" aria-labelledby="tendencyTitle">
-            <header class="block-head">
-              <h2 class="block-title" id="tendencyTitle">타고난 성향과 기질</h2>
-              <p class="block-sub">2027 운세를 읽기 전에 내가 타고난 그릇부터 살펴볼게요. 일간, 오행 분포, 일지, 십신을 조합해 성격과 강점, 조심할 버릇, 잘 맞는 일과 관계 스타일을 자세히 풀었습니다.</p>
-            </header>
-            <div id="tendencyBody"></div>
-          </article>
+          
 
           <article class="one-card">
             <p class="one-label" id="oneLabel">2027 정미년 한 줄 총운</p>
@@ -1765,6 +1741,34 @@ select.input option{background:#0B1529; color:#DCE8F5}
             </div>
             <p class="prompt-hint">AI가 질문을 이해하기 쉽도록 역할, 상담 대상 정보, 요청, 출력 형식, 제약 조건을 담았습니다. 답변이 마음에 들면 상반기 조심할 시기를 더 구체적으로 알려 달라는 식으로 이어서 질문해 보세요. 복사 버튼이 작동하지 않는 환경에서는 질문 영역을 길게 눌러 전체 선택한 뒤 복사할 수 있습니다.</p>
           </article>
+        </section>
+
+        <!-- 공유하기 (결과 하단) -->
+        <section class="share-card glass" id="shareTop" aria-label="친구와 단톡방에 공유하기">
+          <div class="share-head">
+            <h2 class="share-title">친구, 단톡방에 공유하기</h2>
+            <p class="share-sub">내 사주 한 줄 요약이나 페이지 링크를 복사해 카톡, 쓰레드, 블로그에 바로 붙여 넣어 보세요. 생년월일과 출생 시간은 공유 문구에 들어가지 않습니다.</p>
+          </div>
+          <p class="share-preview js-share-preview" aria-live="polite"></p>
+          <div class="share-actions">
+            <button class="btn btn-gold js-share-summary" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2"/></svg>
+              <span class="sbtn-txt">내 사주 한 줄 요약 복사<small>카톡, 쓰레드, 단톡방에 붙여 넣기</small></span>
+            </button>
+            <button class="btn btn-jade js-share-link" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></svg>
+              <span class="sbtn-txt">페이지 링크 복사<small>sinnam88.github.io/saju-2027</small></span>
+            </button>
+            <button class="btn btn-ghost js-share-native" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+              <span class="sbtn-txt">기기 공유하기<small>공유 시트 열기, 미지원 시 자동 복사</small></span>
+            </button>
+            <button class="btn btn-gold share-card-hl js-share-card" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M9 8h6M9 12h4"/><path d="M12 15v4M10 17l2 2 2-2"/></svg>
+              <span class="sbtn-txt">9:16 운세 카드 이미지 저장<small>인스타 스토리, 카톡 공유용 PNG</small></span>
+            </button>
+          </div>
+          <p class="share-foot">한 줄 요약에는 일간 캐릭터와 올해 핵심 키워드만 담깁니다. 이름, 생년월일, 출생 시간은 절대 들어가지 않아요.</p>
         </section>
 
         <section class="cta-card glass" aria-labelledby="ctaTitle">
